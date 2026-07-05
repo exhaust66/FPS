@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects\\fps freecodecamp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\player attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\player attack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\attack script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\attack script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|d:\\unity projects\\fps freecodecamp\\assets\\scripts\\health script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\health script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|d:\\unity projects\\fps freecodecamp\\assets\\scripts\\enemy scripts\\enemy controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy scripts\\enemy controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\weapon scripts\\weapon handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon scripts\\weapon handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\enemy scripts\\enemy animator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy scripts\\enemy animator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\weapon scripts\\arrowbowscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon scripts\\arrowbowscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\helper script\\tag holder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\helper script\\tag holder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\weapon scripts\\weapon manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon scripts\\weapon manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\player movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\player movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\player sprint and crouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\player sprint and crouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\player footsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\player footsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|D:\\Unity Projects\\fps freecodecamp\\assets\\scripts\\player script\\mouse look.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7242F533-26AF-EDBC-6B5C-C05930B87A22}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player script\\mouse look.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Health Script.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Health Script.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Health Script.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Health Script.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Health Script.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:32:49.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Attack Script.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Attack Script.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Attack Script.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Attack Script.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Attack Script.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:05:00.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy Controller.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Enemy Scripts\\Enemy Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy Scripts\\Enemy Controller.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Enemy Scripts\\Enemy Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy Scripts\\Enemy Controller.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAiwLEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:46:58.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemy Animator.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Enemy Scripts\\Enemy Animator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy Scripts\\Enemy Animator.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Enemy Scripts\\Enemy Animator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy Scripts\\Enemy Animator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:22:37.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArrowBowScript.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\ArrowBowScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon Scripts\\ArrowBowScript.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\ArrowBowScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon Scripts\\ArrowBowScript.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T00:47:44.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player Attack.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Attack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Player Attack.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Attack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Player Attack.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAowI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:53:47.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Weapon Manager.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\Weapon Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon Scripts\\Weapon Manager.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\Weapon Manager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon Scripts\\Weapon Manager.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T01:21:47.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Weapon Handler.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\Weapon Handler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon Scripts\\Weapon Handler.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Weapon Scripts\\Weapon Handler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon Scripts\\Weapon Handler.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAADwvzQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:35:57.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Player FootSteps.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player FootSteps.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Player FootSteps.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player FootSteps.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Player FootSteps.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:20:14.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Player Sprint And Crouch.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Sprint And Crouch.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Player Sprint And Crouch.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Sprint And Crouch.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Player Sprint And Crouch.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T01:09:23.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Mouse Look.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Mouse Look.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Mouse Look.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Mouse Look.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Mouse Look.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwEoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:49:29.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tag Holder.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Helper Script\\Tag Holder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Helper Script\\Tag Holder.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Helper Script\\Tag Holder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Helper Script\\Tag Holder.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:13:26.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Player Movement.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Movement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player Script\\Player Movement.cs",
+              "ToolTip": "D:\\Unity Projects\\fps freecodecamp\\Assets\\Scripts\\Player Script\\Player Movement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player Script\\Player Movement.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:24:30.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
